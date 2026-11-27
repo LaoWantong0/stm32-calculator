@@ -15,6 +15,11 @@ DebugConfig/
 *.d
 *.i
 
+# PC 端测试产物
+*.exe
+*.bmp
+User/test/test_*
+
 # Logs
 build_log.txt
 flash_log.txt

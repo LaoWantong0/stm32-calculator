@@ -98,17 +98,35 @@ SPI TFT 显示、锂电池 Boost 升压供电的计算器。
 
 ```
 User/
-  main.c            主循环：扫描键盘 → 解析表达式 → 刷新显示
-  BSP/board_config.h 全部引脚与硬件参数（换板只改这里）
-  BSP/serial.c       USART1 中断 + 环形缓冲
-  BSP/key.c          3×7 矩阵扫描 + 消抖
-  UI/Lcd.c           ILI9341 驱动（SPI1 轮询写）
-  UI/Ui.c            界面绘制
-  App/app_input.c    按键 → 表达式
-  App/app_calc.c     四则运算求值
+  main.c                 主循环：扫描键盘 → 解析表达式 → 刷新显示
+  BSP/board_config.h     全部引脚与硬件参数（换板只改这里）
+  BSP/Delay.c            延时
+  Input/Key.c            3×7 矩阵扫描 + 消抖
+  Input/KeyLogic.c       按键语义（数字 / 运算符 / 功能键）
+  Input/Serial.c         USART1 中断 + 环形缓冲
+  Core/Calculator.c      表达式求值
+  Core/FnKey.c           函数键与 {name} 记号解析
+  UI/Lcd.c               ILI9341 驱动（SPI1 轮询写）
+  UI/Ui.c, UiLayout.c    界面绘制与布局
+  App/app_input.c        按键 → 输入缓冲
+  App/app_exec.c         执行 / 求值
+  App/app_layer.c        多级显示层
+  System/                StdPeriph 配置与中断
+  test/                  PC 端单元测试（stub 掉硬件，无板也能跑）
 ```
 
-### 3.2 编译与烧录
+### 3.2 PC 端单元测试
+
+业务逻辑（表达式求值、按键语义、输入缓冲、显示布局）与硬件解耦，
+`User/test/` 用 stub 替换 LCD / 按键 / 串口，可以直接在电脑上编译运行：
+
+```bat
+powershell -File User\test\run_tests.ps1
+```
+
+没有板子也能验证逻辑，这是本项目里**唯一能在 CI 上跑的回归测试**。
+
+### 3.3 编译与烧录
 
 ```bat
 :: Keil uVision（StdPeriph 库）
@@ -116,7 +134,7 @@ UV4.exe -r project.uvprojx -j0 -o build.log
 fromelf --bin Objects\project.axf --output calculator.bin
 
 :: UART ISP 烧录（需先按住 KEY2 再上电进 bootloader）
-powershell -File tools\isp_flash.ps1 -Port COM12
+powershell -File Tools\isp_flash.ps1 -Port COM12
 ```
 
 成功标志：`*** FLASH SUCCESS ***`
@@ -143,12 +161,12 @@ node PCB_compact\make_final.js       :: 合成总图
 ## 5. 目录
 
 ```
-├─ User/            固件（BSP / UI / App）
+├─ User/            固件（BSP / Input / Core / UI / App / System）
+│  └─ test/         PC 端单元测试（stub 硬件，无板可跑）
 ├─ PCB_compact/     载板：生成脚本、自检脚本、KiCad 板档、预览图
-├─ PCB_100x100/     早期全尺寸方案（原理图/文档）
-├─ PCB_100x150/     更早版本，留档
-├─ Tools/           ISP 烧录脚本
+├─ Tools/           ISP 烧录、串口日志、字模生成
 ├─ Library/         StdPeriph 库
+├─ Start/           启动文件、内核文件
 └─ project.uvprojx  Keil 工程
 ```
 

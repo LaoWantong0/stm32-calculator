@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1640" height="790" viewBox="0 0 1640 790" font-family="'Microsoft YaHei','Segoe UI',sans-serif">
+<rect width="1640" height="790" fill="#0f1319"/>
+<text x="20" y="42" fill="#e6eff6" font-size="28" font-weight="600">J_EXP 脚名方向参考卡（1x12 竖排；pin1 在最上，pin12 在最下）</text>
+<text x="20" y="76" fill="#8fa3b0" font-size="18">左边是脚名、右边圆点是焊盘。角度值 = calc.kicad_pcb 里 fp_text 的 rot 原值。</text>
+<rect x="20" y="96" width="388" height="640" rx="10" fill="#151b23" stroke="#2a3742"/>
+<text x="38" y="134" fill="#e0d24a" font-size="30" font-weight="700">①  0°</text>
+<text x="38" y="162" fill="#8fa3b0" font-size="17">0°（横排）</text>
+<text x="38" y="186" fill="#7fe0c0" font-size="17">从左往右</text>
+<circle cx="340" cy="240" r="14" fill="#3f8fd0"/>
+<text x="366" y="246" fill="#5d707d" font-size="15">1</text>
+<text x="185" y="250" fill="#e0d24a" font-size="32" text-anchor="middle">3V3</text>
+<circle cx="340" cy="316" r="14" fill="#3f8fd0"/>
+<text x="366" y="322" fill="#5d707d" font-size="15">3</text>
+<text x="185" y="326" fill="#e0d24a" font-size="32" text-anchor="middle">GND</text>
+<circle cx="340" cy="392" r="14" fill="#3f8fd0"/>
+<text x="366" y="398" fill="#5d707d" font-size="15">5</text>
+<text x="185" y="402" fill="#e0d24a" font-size="32" text-anchor="middle">T_CS</text>
+<circle cx="340" cy="468" r="14" fill="#3f8fd0"/>
+<text x="366" y="474" fill="#5d707d" font-size="15">7</text>
+<text x="185" y="478" fill="#e0d24a" font-size="32" text-anchor="middle">T_CLK</text>
+<circle cx="340" cy="544" r="14" fill="#3f8fd0"/>
+<text x="366" y="550" fill="#5d707d" font-size="15">9</text>
+<text x="185" y="554" fill="#e0d24a" font-size="32" text-anchor="middle">T_SDI</text>
+<circle cx="340" cy="620" r="14" fill="#3f8fd0"/>
+<text x="366" y="626" fill="#5d707d" font-size="15">11</text>
+<text x="185" y="630" fill="#e0d24a" font-size="32" text-anchor="middle">PA11</text>
+<rect x="420" y="96" width="388" height="640" rx="10" fill="#151b23" stroke="#2a3742"/>
+<text x="438" y="134" fill="#e0d24a" font-size="30" font-weight="700">②  90°</text>
+<text x="438" y="162" fill="#8fa3b0" font-size="17">90°（当前文件）</text>
+<text x="438" y="186" fill="#7fe0c0" font-size="17">从上往下读，字头朝右</text>
+<circle cx="740" cy="240" r="14" fill="#3f8fd0"/>
+<text x="766" y="246" fill="#5d707d" font-size="15">1</text>
+<text x="585" y="250" fill="#e0d24a" font-size="32" text-anchor="middle" transform="rotate(90 585 240)">3V3</text>
+<circle cx="740" cy="316" r="14" fill="#3f8fd0"/>
+<text x="766" y="322" fill="#5d707d" font-size="15">3</text>
+<text x="585" y="326" fill="#e0d24a" font-size="32" text-anchor="middle" transform="rotate(90 585 316)">GND</text>
+<circle cx="740" cy="392" r="14" fill="#3f8fd0"/>
+<text x="766" y="398" fill="#5d707d" font-size="15">5</text>
+<text x="585" y="402" fill="#e0d24a" font-size="32" text-anchor="middle" transform="rotate(90 585 392)">T_CS</text>
+<circle cx="740" cy="468" r="14" fill="#3f8fd0"/>
+<text x="766" y="474" fill="#5d707d" font-size="15">7</text>
+<text x="585" y="478" fill="#e0d24a" font-size="32" text-anchor="middle" transform="rotate(90 585 468)">T_CLK</text>
+<circle cx="740" cy="544" r="14" fill="#3f8fd0"/>
+<text x="766" y="550" fill="#5d707d" font-size="15">9</text>
+<text x="585" y="554" fill="#e0d24a" font-size="32" text-anchor="middle" transform="rotate(90 585 544)">T_SDI</text>
+<circle cx="740" cy="620" r="14" fill="#3f8fd0"/>
+<text x="766" y="626" fill="#5d707d" font-size="15">11</text>
+<text x="585" y="630" fill="#e0d24a" font-size="32" text-anchor="middle" transform="rotate(90 585 620)">PA11</text>
+<rect x="820" y="96" width="388" height="640" rx="10" fill="#151b23" stroke="#2a3742"/>
+<text x="838" y="134" fill="#e0d24a" font-size="30" font-weight="700">③  180°</text>
+<text x="838" y="162" fill="#8fa3b0" font-size="17">180°</text>
+<text x="838" y="186" fill="#7fe0c0" font-size="17">倒着的横排</text>
+<circle cx="1140" cy="240" r="14" fill="#3f8fd0"/>
+<text x="1166" y="246" fill="#5d707d" font-size="15">1</text>
+<text x="985" y="250" fill="#e0d24a" font-size="32" text-anchor="middle" transform="rotate(180 985 240)">3V3</text>
+<circle cx="1140" cy="316" r="14" fill="#3f8fd0"/>
+<text x="1166" y="322" fill="#5d707d" font-size="15">3</text>
+<text x="985" y="326" fill="#e0d24a" font-size="32" text-anchor="middle" transform="rotate(180 985 316)">GND</text>
+<circle cx="1140" cy="392" r="14" fill="#3f8fd0"/>
+<text x="1166" y="398" fill="#5d707d" font-size="15">5</text>
+<text x="985" y="402" fill="#e0d24a" font-size="32" text-anchor="middle" transform="rotate(180 985 392)">T_CS</text>
+<circle cx="1140" cy="468" r="14" fill="#3f8fd0"/>
+<text x="1166" y="474" fill="#5d707d" font-size="15">7</text>
+<text x="985" y="478" fill="#e0d24a" font-size="32" text-anchor="middle" transform="rotate(180 985 468)">T_CLK</text>
+<circle cx="1140" cy="544" r="14" fill="#3f8fd0"/>
+<text x="1166" y="550" fill="#5d707d" font-size="15">9</text>
+<text x="985" y="554" fill="#e0d24a" font-size="32" text-anchor="middle" transform="rotate(180 985 544)">T_SDI</text>
+<circle cx="1140" cy="620" r="14" fill="#3f8fd0"/>
+<text x="1166" y="626" fill="#5d707d" font-size="15">11</text>
+<text x="985" y="630" fill="#e0d24a" font-size="32" text-anchor="middle" transform="rotate(180 985 620)">PA11</text>
+<rect x="1220" y="96" width="388" height="640" rx="10" fill="#151b23" stroke="#2a3742"/>
+<text x="1238" y="134" fill="#e0d24a" font-size="30" font-weight="700">④  270°</text>
+<text x="1238" y="162" fill="#8fa3b0" font-size="17">270°</text>
+<text x="1238" y="186" fill="#7fe0c0" font-size="17">从下往上读，字头朝左</text>
+<circle cx="1540" cy="240" r="14" fill="#3f8fd0"/>
+<text x="1566" y="246" fill="#5d707d" font-size="15">1</text>
+<text x="1385" y="250" fill="#e0d24a" font-size="32" text-anchor="middle" transform="rotate(270 1385 240)">3V3</text>
+<circle cx="1540" cy="316" r="14" fill="#3f8fd0"/>
+<text x="1566" y="322" fill="#5d707d" font-size="15">3</text>
+<text x="1385" y="326" fill="#e0d24a" font-size="32" text-anchor="middle" transform="rotate(270 1385 316)">GND</text>
+<circle cx="1540" cy="392" r="14" fill="#3f8fd0"/>
+<text x="1566" y="398" fill="#5d707d" font-size="15">5</text>
+<text x="1385" y="402" fill="#e0d24a" font-size="32" text-anchor="middle" transform="rotate(270 1385 392)">T_CS</text>
+<circle cx="1540" cy="468" r="14" fill="#3f8fd0"/>
+<text x="1566" y="474" fill="#5d707d" font-size="15">7</text>
+<text x="1385" y="478" fill="#e0d24a" font-size="32" text-anchor="middle" transform="rotate(270 1385 468)">T_CLK</text>
+<circle cx="1540" cy="544" r="14" fill="#3f8fd0"/>
+<text x="1566" y="550" fill="#5d707d" font-size="15">9</text>
+<text x="1385" y="554" fill="#e0d24a" font-size="32" text-anchor="middle" transform="rotate(270 1385 544)">T_SDI</text>
+<circle cx="1540" cy="620" r="14" fill="#3f8fd0"/>
+<text x="1566" y="626" fill="#5d707d" font-size="15">11</text>
+<text x="1385" y="630" fill="#e0d24a" font-size="32" text-anchor="middle" transform="rotate(270 1385 620)">PA11</text>
+<text x="20" y="768" fill="#8fa3b0" font-size="17">读法：② 每个字名都是 3 在上、末位在下；④ 正好反过来。看立创EDA 里 J_EXP 那列像哪一格。</text>
+</svg>

@@ -1,0 +1,32 @@
+# Keil build output
+Objects/
+Listings/
+DebugConfig/
+*.uvguix.*
+*.bak
+*.dep
+*.lnp
+*.axf
+*.hex
+*.map
+*.lst
+*.crf
+*.o
+*.d
+*.i
+
+# Logs
+build_log.txt
+flash_log.txt
+JLinkLog.txt
+
+# PC unit test build output (CMake)
+build/
+
+# OS / editor
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Accidental file
+*.sshknown_hosts

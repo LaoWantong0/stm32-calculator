@@ -1,0 +1,7 @@
+# 中间产物（node render_svg.js 生成的 SVG 草稿，不入库）
+render_front.svg
+render_back.svg
+render_*.png
+
+# preview_front.png / preview_back.png 是给文档看的成品预览，需要入库
+!preview_*.png
